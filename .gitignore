@@ -1,0 +1,14 @@
+.env
+.venv/
+*__pycache__/
+*.pyc
+*.pyo
+.chroma_test_db/
+chroma_db/
+data/*
+.git/
+*tests/
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
